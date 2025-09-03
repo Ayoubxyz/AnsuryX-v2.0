@@ -21,7 +21,7 @@ import {
   CheckCircle2,
   Circle,
   Plus
-} from 'lucide-react';ide-react';
+} from 'lucide-react';
 
 export default function Dashboard() {
   const { user, signOut } = useAuth();
